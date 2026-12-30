@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Login - MailForensic AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/login.css" />
+<script src="../js/theme.js"></script>
+</head>
+<body data-lit="false" data-page="login">
+<header class="hud">
+  <div class="hud-brand" aria-label="MailForensic AI">
+    <img class="brand__mark" src="../assets/mailforensic-logo.png" alt="MailForensic AI" />
+    <div>
+      <div class="brand__name">MAILFORENSIC <span>AI</span></div>
+      <div class="brand__tag">Email Forensic Suite</div>
+    </div>
+  </div>
+  <button type="button" class="lamp-toggle" id="litBtn" aria-pressed="true">
+    Lamp: Off
+  </button>
+</header>
+
+<div class="lamp">
+  <div class="cone"></div>
+  <svg class="lamp-svg" viewBox="0 0 240 164" fill="none">
+    <line class="lamp-cord" x1="120" y1="0" x2="120" y2="62" stroke-width="2" />
+    <rect class="lamp-cap" x="112" y="60" width="16" height="12" rx="2" />
+    <path class="lamp-shade" d="M106 72 C90 78 68 96 56 122 C82 128 158 128 184 122 C172 96 150 78 134 72 Z" />
+    <ellipse class="lamp-base" cx="120" cy="122" rx="64" ry="8" />
+    <g class="cord-btn" id="cordBtn" role="button" tabindex="0" aria-label="Pull cord to toggle lamp">
+      <line x1="120" y1="124" x2="120" y2="148" stroke="#9ca3af" stroke-width="1.4" />
+      <rect x="116" y="146" width="8" height="15" rx="2" fill="#60a5fa" />
+    </g>
+  </svg>
+</div>
+
+<main class="plate" aria-label="MailForensic AI Authentication">
+  <div class="brand-row">
+    <img class="brand__mark" src="../assets/mailforensic-logo.png" alt="MailForensic AI" />
+    <div>
+      <div class="brand__name">MAILFORENSIC <span>AI</span></div>
+      <div class="brand__tag">AUTHORIZED ACCESS</div>
+    </div>
+  </div>
+
+  <h1 id="title">Welcome back</h1>
+  <p class="sub" id="sub">Authenticate to access the email analysis workspace.</p>
+
+  <form id="authForm" novalidate>
+    <div class="field" id="nameField" hidden>
+      <label for="nameIn">Full name <span class="err" id="nameErr"></span></label>
+      <input id="nameIn" type="text" autocomplete="name" placeholder="Analyst name" />
+    </div>
+
+    <div class="field" id="emailField">
+      <label for="emailIn">Username or email <span class="err" id="emailErr"></span></label>
+      <input id="emailIn" type="text" autocomplete="username" placeholder="Enter your username or email" required />
+    </div>
+
+    <div class="field" id="passField">
+      <label for="passIn">Password <span class="err" id="passErr"></span></label>
+      <div class="pw-box">
+        <input id="passIn" type="password" autocomplete="current-password" placeholder="Enter your password" required />
+        <button type="button" class="eye" id="eyeBtn" aria-label="Show password" aria-pressed="false">Show</button>
+      </div>
+    </div>
+
+    <button type="submit" class="cta" id="submitBtn">Sign In</button>
+    <p class="status" id="status" role="status" aria-live="polite" hidden></p>
+    <a class="auth-recovery-link" href="forgot-password.html">Forgot admin password?</a>
+  </form>
+</main>
+
+<div class="login-user-picker">
+  <label for="loginUserSelect">Choose user</label>
+  <select id="loginUserSelect"></select>
+</div>
+
+<script src="../js/login.js"></script>
+</body>
+</html>

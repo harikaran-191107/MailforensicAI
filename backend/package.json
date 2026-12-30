@@ -1,0 +1,16 @@
+{
+  "name": "mailforensicai-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MailForensic AI authentication and password recovery service",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.1"
+  }
+}

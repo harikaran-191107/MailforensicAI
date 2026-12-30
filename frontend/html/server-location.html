@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Server and Location - MailForensic AI</title>
+    <link rel="stylesheet" href="../css/server-location.css" />
+    <script src="../js/theme.js"></script>
+  </head>
+  <body data-page="server-location">
+    <div class="frame">
+      <header class="casebar">
+        <div class="casebar__brand">
+          <img class="brand__mark" src="../assets/mailforensic-logo.png" alt="MailForensic AI" />
+          <div class="brand__text">
+            <div class="brand__name">MAILFORENSIC <span>AI</span></div>
+            <div class="brand__tag">Check the email, see why it is risky</div>
+          </div>
+        </div>
+        <div class="casebar__case">
+          <div class="case__field">
+            <span class="case__label">Case ID</span
+            ><span class="case__value" id="caseId">10234</span>
+          </div>
+          <div class="case__field">
+            <span class="case__label">Email ID</span
+            ><span class="case__value mono" id="caseHash">—</span>
+          </div>
+        </div>
+        <div class="casebar__risk">
+          <div class="risk__ring" id="riskRing" data-level="none">
+            <span id="riskScore">--</span>
+          </div>
+          <div class="risk__meta">
+            <span class="risk__label">Danger level</span
+            ><span class="risk__class" id="riskClass">Waiting for email</span>
+          </div>
+        </div>
+        <div class="casebar__account">
+          <div class="account__identity">
+            <span class="account__name" id="accountDisplayName"
+              >Email Checker</span
+            ><span class="account__username" id="accountUsername">analyst</span>
+          </div>
+          <button
+            class="btn btn--ghost account__button"
+            id="openAccount"
+            type="button"
+          >
+            Account
+          </button>
+        </div>
+      </header>
+      <div class="workbench">
+        <nav class="sidenav" id="sidenav">
+          <button class="sidenav__item" data-tab="intake">
+            <span class="sidenav__num">01</span> Add email</button
+          ><button class="sidenav__item" data-tab="overview">
+            <span class="sidenav__num">02</span> Overview</button
+          ><button class="sidenav__item" data-tab="headers">
+            <span class="sidenav__num">03</span> Sender checks</button
+          ><button class="sidenav__item" data-tab="ai">
+            <span class="sidenav__num">04</span> Message warning signs</button
+          ><button class="sidenav__item is-active" data-tab="infra">
+            <span class="sidenav__num">05</span> Server and location</button
+          ><button class="sidenav__item" data-tab="graph">
+            <span class="sidenav__num">06</span> Connection map</button
+          ><button class="sidenav__item" data-tab="timeline">
+            <span class="sidenav__num">07</span> Email travel path</button
+          ><button class="sidenav__item" data-tab="evidence">
+            <span class="sidenav__num">08</span> Proof record</button
+          ><button class="sidenav__item" data-tab="report">
+            <span class="sidenav__num">09</span> Download report</button
+          ><button class="sidenav__item" data-tab="account">
+            <span class="sidenav__num">10</span> Account
+          </button>
+          <div class="sidenav__spacer"></div>
+          <div class="sidenav__legend">
+            <div class="legend__title">Workflow</div>
+            <svg class="workflow-chart" viewBox="0 0 210 238" role="img" aria-label="Workflow from top to bottom: check, trace, connect, explain, save, report">
+              <defs><marker id="workflow-arrow-location" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0 L5 2.5 L0 5 Z" /></marker></defs>
+              <g class="workflow-connectors">
+                <path d="M105 30 V40" marker-end="url(#workflow-arrow-location)" />
+                <path d="M105 70 V80" marker-end="url(#workflow-arrow-location)" />
+                <path d="M105 110 V120" marker-end="url(#workflow-arrow-location)" />
+                <path d="M105 150 V160" marker-end="url(#workflow-arrow-location)" />
+                <path d="M105 190 V200" marker-end="url(#workflow-arrow-location)" />
+              </g>
+              <g class="workflow-node" transform="translate(30 4)"><rect width="150" height="26" rx="6" /><text x="75" y="17">CHECK</text></g>
+              <g class="workflow-node" transform="translate(30 44)"><rect width="150" height="26" rx="6" /><text x="75" y="17">TRACE</text></g>
+              <g class="workflow-node" transform="translate(30 84)"><rect width="150" height="26" rx="6" /><text x="75" y="17">CONNECT</text></g>
+              <g class="workflow-node" transform="translate(30 124)"><rect width="150" height="26" rx="6" /><text x="75" y="17">EXPLAIN</text></g>
+              <g class="workflow-node" transform="translate(30 164)"><rect width="150" height="26" rx="6" /><text x="75" y="17">SAVE</text></g>
+              <g class="workflow-node" transform="translate(30 204)"><rect width="150" height="26" rx="6" /><text x="75" y="17">REPORT</text></g>
+            </svg>
+          </div>
+        </nav>
+        <main class="panel">
+          <div class="tab is-active" id="tab-infra">
+            <div class="tab__head">
+              <h1>Server and location</h1>
+              <p>
+                Shows where the email server appears to be located. This does
+                not prove who sent the email.
+              </p>
+            </div>
+            <div id="infraContent" class="empty-state">
+              No email checked yet.
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </body>
+  <script src="../js/workbench.js"></script>
+  <script src="../js/account.js"></script>
+  <script src="../js/server-location.js"></script>
+</html>

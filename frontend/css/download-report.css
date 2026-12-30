@@ -1,0 +1,12 @@
+@import url("common.css");
+@import url("workbench.css");
+@import url("account.css");
+@import url("theme.css");
+
+.report-actions {
+  justify-content: center;
+}
+
+.report-preview {
+  margin-inline: auto;
+}
