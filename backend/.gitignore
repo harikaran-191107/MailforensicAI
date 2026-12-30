@@ -1,0 +1,17 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Administrator credentials
+data/admin.json
+
+# Dependencies
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Server files
+server.pid
