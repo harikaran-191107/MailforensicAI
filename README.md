@@ -128,11 +128,11 @@ The project aims to support the examination of email-related information and pro
 
 ### 3. Forensic Results
 
-![Forensic Results](frontend/assets/forensics-report.png)
+![Forensic Results](frontend/assets/forensics-repot.png)
 
 ### 4. Admin Login
 
-![Admin Login](frontend/assets/admin-login.png)
+![Admin Login](frontend/assets/Admin-login.png)
 
 *Replace these screenshot paths with the actual image filenames available in your project.*
 
