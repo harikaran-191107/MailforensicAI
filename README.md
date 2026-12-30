@@ -128,7 +128,7 @@ The project aims to support the examination of email-related information and pro
 
 ### 3. Forensic Results
 
-![Forensic Results](frontend/assets/forensic-results.png)
+![Forensic Results](frontend/assets/forensics-report.png)
 
 ### 4. Admin Login
 
