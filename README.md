@@ -1,4 +1,4 @@
-![MailForensicAI Banner](frontend/assets/banner.png)
+![MailForensicAI Banner](assets/banner.png)
 # 📧 MailForensicAI
 
 ### AI-Powered Email Forensics Platform.
@@ -121,21 +121,20 @@ The project aims to support the examination of email-related information and pro
 
 ### 1. Main Dashboard
 
-![MailForensicAI Dashboard](frontend/assets/dashboard.png)
+![MailForensicAI Dashboard](assets/dashboard.png)
 
 ### 2. Email Analysis
 
-![Email Analysis](frontend/assets/email-analysis.png)
+![Email Analysis](assets/email-analysis.png)
 
 ### 3. Forensic Results
 
-![Forensic Results](frontend/assets/forensics-repot.png)
+![Forensic Results](assets/forensics-repot.png)
 
 ### 4. Admin Login
 
-![Admin Login](frontend/assets/Admin-login.png)
+![Admin Login](assets/Admin-login.png)
 
-*Replace these screenshot paths with the actual image filenames available in your project.*
 
 ## 👨‍💻 Developer
 
