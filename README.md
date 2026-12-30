@@ -1,3 +1,4 @@
+![MailForensicAI Banner](assets/banner.png)
 # 📧 MailForensicAI
 
 ### AI-Powered Email Forensics Platform.
